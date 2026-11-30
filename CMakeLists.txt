@@ -12,7 +12,6 @@ set(SRCS
 
 set(PRIV_REQUIRES
     esp_bus
-    json
     mbedtls
     esp_timer
 )
